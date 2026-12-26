@@ -1,0 +1,15 @@
+
+{"_id":{"$oid":"6770a1b2c3d4e5f607182930"},
+ "restaurantId":{"$oid":"6770a1b2c3d4e5f607182901"},
+ "customer":{"_id":{"$oid":"6770a1b2c3d4e5f607182911"},"name":"Алия Серикова","phone":"+7 700 000 00 00"},
+ "courierId":{"$oid":"6770a1b2c3d4e5f607182921"},
+ "address":{"street":"пр. Мангилик Ел","building":"10","apartment":"25"},
+ "items":[{"menuItemId":{"$oid":"6770a1b2c3d4e5f607182941"},"name":"Плов","price":2500,"qty":2},
+  {"menuItemId":{"$oid":"6770a1b2c3d4e5f607182942"},"name":"Салат ачичук","price":1200,"qty":1}],
+ "deliveryFee":500,"total":6700,"status":"delivered",
+ "statusHistory":[{"status":"new","at":{"$date":"2026-12-27T13:00:00Z"}},
+  {"status":"cooking","at":{"$date":"2026-12-27T13:03:00Z"}},
+  {"status":"ready","at":{"$date":"2026-12-27T13:20:00Z"}},
+  {"status":"delivering","at":{"$date":"2026-12-27T13:25:00Z"}},
+  {"status":"delivered","at":{"$date":"2026-12-27T13:45:00Z"}}],
+ "createdAt":{"$date":"2026-12-27T13:00:00Z"}}
