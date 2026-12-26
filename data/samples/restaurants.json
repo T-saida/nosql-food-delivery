@@ -1,0 +1,6 @@
+{"_id":{"$oid":"6770a1b2c3d4e5f607182901"},
+ "name":"Чайхана Навруз","address":"ул. Сыганак, 18","cuisine":["узбекская","казахская"],"isOpen":true,
+ "menu":[{"menuItemId":{"$oid":"6770a1b2c3d4e5f607182941"},"name":"Плов","price":2500,"available":true},
+  {"menuItemId":{"$oid":"6770a1b2c3d4e5f607182942"},"name":"Салат ачичук","price":1200,"available":true}],
+ "ratingAvg":4.7,"ratingCount":312,
+ "recentReviews":[{"customerName":"Алия","rating":5,"text":"Плов горячий, привезли быстро","createdAt":{"$date":"2026-12-27T14:10:00Z"}}]}
