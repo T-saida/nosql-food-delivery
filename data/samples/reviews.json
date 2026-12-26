@@ -1,0 +1,3 @@
+{"_id":{"$oid":"6770a1b2c3d4e5f607182951"},"orderId":{"$oid":"6770a1b2c3d4e5f607182930"},
+ "restaurantId":{"$oid":"6770a1b2c3d4e5f607182901"},"customerId":{"$oid":"6770a1b2c3d4e5f607182911"},
+ "customerName":"Алия","rating":5,"text":"Плов горячий, привезли быстро","createdAt":{"$date":"2026-12-27T14:10:00Z"}}
