@@ -1,0 +1,3 @@
+{"_id":{"$oid":"6770a1b2c3d4e5f607182911"},"name":"Алия Серикова","phone":"+7 700 000 00 00",
+ "addresses":[{"street":"пр. Мангилик Ел","building":"10","apartment":"25"}],
+ "createdAt":{"$date":"2026-09-01T10:00:00Z"}}
